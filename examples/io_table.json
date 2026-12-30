@@ -1,0 +1,24 @@
+{
+  "name": "Illustrative five-sector regional economy with an economic-zone investment shock",
+  "note": "SYNTHETIC, ILLUSTRATIVE DATA ONLY - coefficients and the shock are invented to demonstrate the input format and do not describe any real region, zone or project.",
+  "unit": "million currency units (employment in jobs)",
+  "sectors": ["Agriculture", "Manufacturing", "Construction", "Trade and transport", "Services"],
+  "A": [
+    [0.10, 0.12, 0.01, 0.02, 0.01],
+    [0.08, 0.25, 0.28, 0.10, 0.06],
+    [0.01, 0.02, 0.03, 0.02, 0.03],
+    [0.05, 0.08, 0.07, 0.10, 0.06],
+    [0.03, 0.06, 0.08, 0.12, 0.15]
+  ],
+  "income_coefficients": [0.30, 0.18, 0.25, 0.30, 0.38],
+  "household_consumption_coefficients": [0.15, 0.20, 0.01, 0.18, 0.25],
+  "value_added_coefficients": [0.60, 0.32, 0.40, 0.52, 0.58],
+  "employment_coefficients": [45, 12, 22, 28, 20],
+  "final_demand_shock": {
+    "Manufacturing": 250,
+    "Construction": 150,
+    "Trade and transport": 20,
+    "Services": 30
+  },
+  "tax_rates": {"labour_income": 0.08, "value_added": 0.10}
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "zone-impact: economic impact estimation for economic zones and industrial parks"
+abstract: "A small Python package and command-line tool for estimating the regional economic impact of economic zones and industrial parks: Type I and Type II input-output (Leontief) multipliers and impacts, a two-way fixed effects difference-in-differences estimator with cluster-robust standard errors and an event-study table, and a jobs and fiscal summary."
+authors:
+  - name: "MKA Shahinoor Rahman Jahid"
+version: 0.1.0
+date-released: 2026-12-29
+license: MIT
+keywords:
+  - economic impact analysis
+  - input-output model
+  - Leontief multipliers
+  - difference-in-differences
+  - economic zones
+  - industrial parks
+  - regional GDP
